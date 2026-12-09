@@ -16,7 +16,7 @@ public class UserServiceTests {
     UsersService usersService;
     @Test
     void can_create_users(){
-    var user =     usersService.creatUser(new CreateUserRequest(
+    var user = usersService.creatUser(new CreateUserRequest(
                 "tushar",
                 "123456",
                 "123@gmail.com"

@@ -12,4 +12,5 @@ public class CreateUserRequest {
     String password;
     @NonNull
     String email;
+
 }

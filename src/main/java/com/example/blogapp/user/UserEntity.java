@@ -26,6 +26,11 @@ public class UserEntity {
     @NotNull
     private String username;
 
+    @Column(name = "password", nullable = false)
+    @NotNull
+    private String password;
+
+
     @Column(name = "email", nullable = false)
     @NotNull
     private String email;
